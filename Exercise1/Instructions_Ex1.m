@@ -51,7 +51,7 @@ myTerminal.run("");
 %[text] ### Step 5: Test the MATLAB MCP connection
 %[text] We will use a MATLAB plotting task to verify that your agent can send code to MATLAB and that MATLAB can return the result.
 myTerminal.run("Create and execute a MATLAB function that plots a sine wave in MATLAB " + ...
-    "with the title MATLAB Expo Agentic Workshop"); 
+    "with the title MATLAB Agentic Workshop"); 
 pause(1)
 myTerminal.run("");
 %[text] **Action:** Depending on the path your agent takes, you will be asked to approve particular actions. Use your own evaluation and approve the decisions as you see fit. 
